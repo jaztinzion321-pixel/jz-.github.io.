@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaztin Zion | Creative Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:#0b0b0b;color:#f5f5f5;
+  font-family:Arial,sans-serif;line-height:1.6
+}
+nav{
+  display:flex;justify-content:space-between;
+  align-items:center;padding:25px 8%;
+  position:sticky;top:0;background:#0b0b0bee;
+  z-index:10;border-bottom:1px solid #222
+}
+.logo{font-weight:bold;letter-spacing:2px}
+nav a{color:#aaa;text-decoration:none;margin-left:22px;font-size:13px}
+nav a:hover{color:white}
+section{padding:100px 10%}
+.hero{min-height:85vh;display:flex;flex-direction:column;
+justify-content:center}
+.tag{color:#999;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(48px,9vw,100px);line-height:1.05;
+letter-spacing:-5px;margin:25px 0}
+h1 span{color:#888}
+.hero p{color:#aaa;max-width:500px}
+.btn{
+ display:inline-block;margin-top:30px;padding:13px 25px;
+ border:1px solid #eee;color:white;text-decoration:none;
+ transition:.3s
+}
+.btn:hover{background:white;color:black}
+.heading{font-size:38px;margin-bottom:35px}
+.about{background:#111}
+.about p{max-width:700px;color:#aaa;font-size:18px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{border:1px solid #333;padding:13px 20px;color:#ccc}
+.projects{background:#111}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.project{border:1px solid #292929;padding:25px;min-height:180px;
+display:flex;flex-direction:column;justify-content:end}
+.project h3{font-size:22px}
+.project p{color:#888;font-size:14px}
+.contact p{color:#aaa}
+footer{padding:30px 10%;border-top:1px solid #222;
+color:#777;font-size:13px}
+@media(max-width:650px){
+ nav{padding:20px 5%}
+ nav a{margin-left:10px;font-size:11px}
+ section{padding:75px 7%}
+ h1{letter-spacing:-3px}
+ .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">JZ.</div>
+  <div>
+    <a href="#about">ABOUT</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#projects">WORK</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="tag">WELCOME TO MY PORTFOLIO</div>
+  <h1>JAZTIN ZION<br><span>B. CALIJA.</span></h1>
+  <p>
+    Creative mind. Digital creator. Always exploring
+    new ways to turn ideas into something meaningful.
+  </p>
+  <div>
+    <a class="btn" href="#projects">EXPLORE MY WORK ↗</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="tag">01 / ABOUT ME</div>
+  <h2 class="heading">A LITTLE ABOUT ME.</h2>
+  <p>
+    Hi! I'm Jaztin Zion B. Calija, a creative individual
+    interested in editing, digital content, and creative
+    projects. I enjoy experimenting with ideas, learning
+    new skills, and bringing concepts to life through
+    creativity and technology.
+    <br><br>
+    I'm always looking for opportunities to improve,
+    explore, and create something better.
+  </p>
+</section>
+
+<section id="skills">
+  <div class="tag">02 / WHAT I DO</div>
+  <h2 class="heading">MY SKILLS.</h2>
+  <div class="skills">
+    <div class="skill">Video Editing</div>
+    <div class="skill">Content Creation</div>
+    <div class="skill">Creative Editing</div>
+    <div class="skill">Graphic Design</div>
+    <div class="skill">Social Media</div>
+    <div class="skill">Digital Creativity</div>
+    <div class="skill">Creative Thinking</div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="tag">03 / SELECTED WORK</div>
+  <h2 class="heading">MY PROJECTS.</h2>
+  <div class="grid">
+    <div class="project">
+      <h3>01. Video Edits</h3>
+      <p>Short-form videos and creative edits.</p>
+    </div>
+    <div class="project">
+      <h3>02. Social Content</h3>
+      <p>Digital content and social media projects.</p>
+    </div>
+    <div class="project">
+      <h3>03. Creative Design</h3>
+      <p>Visual concepts and graphic experiments.</p>
+    </div>
+    <div class="project">
+      <h3>04. Personal Projects</h3>
+      <p>Ideas, experiments, and creative work.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">04 / GET IN TOUCH</div>
+  <h2 class="heading">LET'S CREATE<br>SOMETHING GREAT.</h2>
+  <p>Have a project or an idea? Let's connect.</p>
+  <a class="btn" href="mailto:your-email@example.com">
+    CONTACT ME ↗
+  </a>
+</section>
+
+<footer>
+  © 2026 JAZTIN ZION B. CALIJA. ALL RIGHTS RESERVED.
+  <br>Designed with creativity.
+</footer>
+
+</body>
+</html>
